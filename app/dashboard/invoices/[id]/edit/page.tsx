@@ -2,6 +2,11 @@ import Form from "@/app/ui/invoices/edit-form";
 import Breadcrumbs from "@/app/ui/invoices/breadcrumbs";
 import { fetchInvoiceById, fetchCustomers } from "@/app/lib/data";
 import { notFound } from "next/navigation";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Edit",
+};
 
 // Next.js nos proporciona los parámetros de la URL mediante props. params es una promesa que contiene un objeto con el id.
 export default async function Page(props: { params: Promise<{ id: string }> }) {
